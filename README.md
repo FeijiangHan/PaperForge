@@ -121,3 +121,13 @@ PaperForge也可以作为你自己paper-reading workflow的起点。
 小红书帖子【用AI读论文两年半，我认为最好用的prompt - 幸运降临中】
 
 https://www.xiaohongshu.com/discovery/item/6a300c2e00000000060363b6?source=webshare&xhsshare=pc_web&xsec_token=ABYfMQEP9MGgfWyKvWBWs6xOMpOBKCFU80meDyRtv5h5A=&xsec_source=pc_share
+
+## Star History
+
+<a href="https://www.star-history.com/?repos=FeijiangHan%2FPaperForge&type=date">
+  <picture>
+    <source media="(prefers-color-scheme: dark)" srcset="https://api.star-history.com/svg?repos=FeijiangHan/PaperForge&amp;type=Date&amp;theme=dark" />
+    <source media="(prefers-color-scheme: light)" srcset="https://api.star-history.com/svg?repos=FeijiangHan/PaperForge&amp;type=Date" />
+    <img alt="PaperForge GitHub Star History" src="https://api.star-history.com/svg?repos=FeijiangHan/PaperForge&amp;type=Date" />
+  </picture>
+</a>
