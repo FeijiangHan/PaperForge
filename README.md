@@ -1,4 +1,4 @@
-# PaperForge
+# PaperForge - The Best Paper Reading Prompt & Agent Skill
 
 [简体中文](./README.md) | [English](./README_EN.md)
 
