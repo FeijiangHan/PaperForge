@@ -2,9 +2,9 @@
 
 [简体中文](./README.md) | [English](./README_EN.md)
 
-**An active paper-reading skill that reconstructs author reasoning, explains methods mechanistically, stress-tests assumptions, and generates follow-up research ideas.**
+**The best research paper reading prompt & agent skill for ChatGPT, Claude, and any LLM. Distilled from 3 years of AI-assisted research to deeply understand papers, reconstruct authors' reasoning, challenge assumptions, and discover new research ideas.**
 
-用 AI 读论文两年半，这是我目前最喜欢、也最常用的一套论文阅读 Prompt。相比单纯总结论文，我更希望理解作者是如何想到这个idea的，并从论文中发现新的研究问题。
+用 AI 读论文三年，这是我目前最喜欢、也最常用的一套论文阅读 Prompt。相比单纯总结论文，我更希望理解作者是如何想到这个idea的，并从论文中发现新的研究问题。
 
 ---
 
