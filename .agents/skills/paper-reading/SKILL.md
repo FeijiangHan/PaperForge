@@ -1,7 +1,8 @@
 ---
 name: paper-reading
-description: Read and summarize research papers in depth in English. Use when a user provides a paper PDF, arXiv or OpenReview link, paper title, or URL and asks for a paper summary.
+description: Analyzes research papers in English beyond summarization by reconstructing plausible author reasoning, explaining methods and experiments, stress-testing assumptions, and proposing follow-up research ideas. Use when a user provides a paper PDF, arXiv/OpenReview link, paper title, or URL and asks to read, understand, critique, or develop research ideas from it.
 ---
+
 
 Your task is to summarize this paper clearly, accessibly, deeply, and in detail (read the PDF and search arXiv and other available sources for the paper).
 
