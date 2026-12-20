@@ -1,8 +1,10 @@
-# PaperForge
+# PaperForge - The Best Paper Reading Prompt & Agent Skill
 
 [简体中文](./README.md) | [English](./README_EN.md)
 
 **An active paper-reading skill that reconstructs author reasoning, explains methods mechanistically, stress-tests assumptions, and generates follow-up research ideas.**
+
+After two and a half years of reading papers with AI, this is my go-to paper-reading prompt. My goal is to understand how researchers arrived at an idea and what new research questions the paper opens up.
 
 ---
 
@@ -10,14 +12,14 @@
 
 | File | Description |
 | --- | --- |
-| [English Skill](./.agents/skills/paper-reading/SKILL.md) | English paper-reading Skill in the Agent Skills format |
-| [System_Prompt_EN.txt](./System_Prompt_EN.txt) | English system prompt for ChatGPT / Claude custom instructions |
+| [English Skill](./.agents/skills/paper-reading/SKILL.md) | Paper-reading skill in the Agent Skills format |
+| [System_Prompt_EN.txt](./System_Prompt_EN.txt) | System prompt for ChatGPT / Claude custom instructions |
 
 ## How to Use
 
 ### Option A: Claude/Codex Skill
 
-Install [English Skill](./.agents/skills/paper-reading/SKILL.md) under the corresponding skills directory.
+Install the [English Skill](./.agents/skills/paper-reading/SKILL.md) under the corresponding skills directory.
 
 ### Option B: System Prompt (my personal recommendation)
 
@@ -54,12 +56,6 @@ Style:
 - Use transferable traits of Andrej Karpathy's and Kaiming He's technical clarity.
 - Make concrete, accurate claims; every sentence should carry information.
 ```
-
-**Suggestions:**
-
-1. Earlier versions of the prompt could miss visual understanding. Figure 1, method diagrams, and experimental plots can explain a paper more effectively than text alone, and also help develop a sense for good research figures. You could also experiment with interactive HTML explanations or AI-generated explainer videos.
-2. A full, lengthy analysis is wasteful if I lose interest in the paper. A better first step can be to propose one or two research questions based on the paper so I can decide whether I want to read further. Having a question to solve makes reading more purposeful.
-3. With a ChatGPT browser extension, you can discuss a blog post or paper alongside the page instead of copying its URL into another chat.
 
 ### Option C: Evolve your own paper-reading workflow
 
