@@ -4,6 +4,8 @@
 
 **An active paper-reading skill that reconstructs author reasoning, explains methods mechanistically, stress-tests assumptions, and generates follow-up research ideas.**
 
+用 AI 读论文两年半，这是我目前最喜欢、也最常用的一套论文阅读 Prompt。相比单纯总结论文，我更希望理解作者是如何想到这个idea的，并从论文中发现新的研究问题。
+
 ---
 
 ## How to Use
@@ -70,15 +72,6 @@
 * 请严格区分四类信息：论文原文明确声称的内容、相关文献中的已有结论、基于证据的合理推断、仍然不确定的猜测。不要把推断写成事实。
 ```
 
-**建议：**：
-
-1. 用之前的prompt总结会导致失去视觉理解，例如某些论文的figure 1和实验画图挺好看的，可以帮我们积累审美，还能帮我们更好的理解论文。
-所以可以试试生成html+交互，也可以试试用 claude opus 5.5一键生成论文讲解可视化视频
-	- 现在ChatGPT和Claude应该可以在正常回答中直接加插入可视化和交互了
-
-2. 安装chatgpt浏览器插件，这样打开一个blog/论文可以直接右侧chat总结，无需拷贝论文链接再发给chat
-
-
 ### Option C: 自我进化
 
 如果你已经有自己的论文阅读prompt或skills，可以让Agent / LLM自动review这个repo，并结合你原来的版本取长补短。
@@ -118,7 +111,7 @@ PaperForge也可以作为你自己paper-reading workflow的起点。
 
 ## Reference
 
-小红书帖子【用AI读论文两年半，我认为最好用的prompt - 幸运降临中】
+我的小红书帖子【用AI读论文两年半，我认为最好用的prompt - 幸运降临中】
 
 https://www.xiaohongshu.com/discovery/item/6a300c2e00000000060363b6?source=webshare&xhsshare=pc_web&xsec_token=ABYfMQEP9MGgfWyKvWBWs6xOMpOBKCFU80meDyRtv5h5A=&xsec_source=pc_share
 
